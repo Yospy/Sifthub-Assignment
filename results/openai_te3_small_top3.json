@@ -1,0 +1,102 @@
+[
+  {
+    "id": "q1",
+    "question": "Describe the specific policies and controls available to prevent data loss and control information flow from the Acme application on unmanaged, employee-owned mobile devices. Detail how data can be contained within the application and what actions can be taken if a device is compromised or lost.",
+    "top_k": [
+      {
+        "chunk_id": "c65",
+        "score": 0.7051824331283569
+      },
+      {
+        "chunk_id": "c64",
+        "score": 0.6473016738891602
+      },
+      {
+        "chunk_id": "c45",
+        "score": 0.6038035750389099
+      }
+    ],
+    "model": "text-embedding-3-small",
+    "k": 3
+  },
+  {
+    "id": "q2",
+    "question": "What is Acme's guiding architectural philosophy for security? Describe the core principles of this architecture, such as how it redefines the security perimeter and its approach to access control.",
+    "top_k": [
+      {
+        "chunk_id": "c55",
+        "score": 0.6912543773651123
+      },
+      {
+        "chunk_id": "c27",
+        "score": 0.654426097869873
+      },
+      {
+        "chunk_id": "c52",
+        "score": 0.6501498818397522
+      }
+    ],
+    "model": "text-embedding-3-small",
+    "k": 3
+  },
+  {
+    "id": "q3",
+    "question": "Our security operations team requires deep integration for monitoring user and administrative activity. Describe the platform's native capabilities for exporting detailed audit logs and the specific mechanisms or connectors provided for integration with enterprise Security Information and Event Management (SIEM) platforms.",
+    "top_k": [
+      {
+        "chunk_id": "c61",
+        "score": 0.6236447691917419
+      },
+      {
+        "chunk_id": "c56",
+        "score": 0.5068519711494446
+      },
+      {
+        "chunk_id": "c40",
+        "score": 0.4830947518348694
+      }
+    ],
+    "model": "text-embedding-3-small",
+    "k": 3
+  },
+  {
+    "id": "q4",
+    "question": "For compliance purposes, we must enforce policies that actively prevent communication between specific user groups. What platform feature allows an administrator to create such a policy, and what is the user experience for individuals in groups where this communication control is enforced?",
+    "top_k": [
+      {
+        "chunk_id": "c60",
+        "score": 0.5955209732055664
+      },
+      {
+        "chunk_id": "c65",
+        "score": 0.4563433825969696
+      },
+      {
+        "chunk_id": "c59",
+        "score": 0.4230698049068451
+      }
+    ],
+    "model": "text-embedding-3-small",
+    "k": 3
+  },
+  {
+    "id": "q5",
+    "question": "Beyond the governance of customer data used by AI features, what is Acme's framework for the responsible development of the AI models themselves? Specifically, what is your policy regarding the sourcing of training data for global models, and what governance processes are in place to validate models for fairness and bias before deployment?",
+    "top_k": [
+      {
+        "chunk_id": "c62",
+        "score": 0.7832234501838684
+      },
+      {
+        "chunk_id": "c36",
+        "score": 0.7428886890411377
+      },
+      {
+        "chunk_id": "c63",
+        "score": 0.7090648412704468
+      }
+    ],
+    "model": "text-embedding-3-small",
+    "k": 3
+  }
+]

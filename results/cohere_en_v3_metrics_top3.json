@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "model": "embed-v4.0",
+    "k": 3,
+    "macro_recall@3": 0.85,
+    "macro_mrr@3": 1.0,
+    "count_questions": 5
+  },
+  "per_question": [
+    {
+      "id": "q1",
+      "question": "Describe the specific policies and controls available to prevent data loss and control information flow from the Acme application on unmanaged, employee-owned mobile devices. Detail how data can be contained within the application and what actions can be taken if a device is compromised or lost.",
+      "recall@3": 0.75,
+      "mrr@3": 1.0
+    },
+    {
+      "id": "q2",
+      "question": "What is Acme's guiding architectural philosophy for security? Describe the core principles of this architecture, such as how it redefines the security perimeter and its approach to access control.",
+      "recall@3": 0.5,
+      "mrr@3": 1.0
+    },
+    {
+      "id": "q3",
+      "question": "Our security operations team requires deep integration for monitoring user and administrative activity. Describe the platform's native capabilities for exporting detailed audit logs and the specific mechanisms or connectors provided for integration with enterprise Security Information and Event Management (SIEM) platforms.",
+      "recall@3": 1.0,
+      "mrr@3": 1.0
+    },
+    {
+      "id": "q4",
+      "question": "For compliance purposes, we must enforce policies that actively prevent communication between specific user groups. What platform feature allows an administrator to create such a policy, and what is the user experience for individuals in groups where this communication control is enforced?",
+      "recall@3": 1.0,
+      "mrr@3": 1.0
+    },
+    {
+      "id": "q5",
+      "question": "Beyond the governance of customer data used by AI features, what is Acme's framework for the responsible development of the AI models themselves? Specifically, what is your policy regarding the sourcing of training data for global models, and what governance processes are in place to validate models for fairness and bias before deployment?",
+      "recall@3": 1.0,
+      "mrr@3": 1.0
+    }
+  ]
+}
